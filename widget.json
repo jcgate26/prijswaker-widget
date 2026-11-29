@@ -1,6 +1,6 @@
 {
  "name": "BF Deals",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
  "deals": 5,
  "groups": [
@@ -35,11 +35,11 @@
    "status": "Deal",
    "best": 148.72,
    "shop": "SharkNinja.nl",
-   "url": "https://www.kieskeurig.nl/gezichtsverzorging/product/77949754-shark-cryoglow-led-masker-met-under-eye-cooling-in-donkerblauw-fw312eubl-van-sharkninja",
+   "url": "https://www.sharkninja.nl/shark-cryoglow-led-masker-met-under-eye-cooling-lila/FW312EUPL.html",
    "coupon": "BFDEAL",
-   "diff_pct": -46.6,
+   "diff_pct": -46.5,
    "avg2026": 278,
-   "threshold": 251,
+   "threshold": 250,
    "owner": "gedeeld"
   },
   {
@@ -53,8 +53,8 @@
    "shop": "cookandsizzle.com",
    "url": "https://www.cookandsizzle.com/nl-nl/products/demeyere-apollo-7-conische-sauteuse-28-cm",
    "coupon": null,
-   "diff_pct": -18.0,
-   "avg2026": 184,
+   "diff_pct": -18.1,
+   "avg2026": 185,
    "threshold": 166,
    "owner": "jasper"
   },
@@ -69,8 +69,8 @@
    "shop": "Amazon",
    "url": "https://www.kieskeurig.nl/energy_light/product/40637724-beurer-tl-85-daglichtlamp",
    "coupon": null,
-   "diff_pct": -16.8,
-   "avg2026": 144,
+   "diff_pct": -16.6,
+   "avg2026": 143,
    "threshold": 129,
    "owner": "jasper"
   },
@@ -85,7 +85,7 @@
    "shop": "Shopvoorgezondheid.nl",
    "url": "https://www.beslist.nl/p/innolux-supernova-led-daglichtlamp-10-000-lux-uv-vrij-en-flikkervrij-licht/286/6420611984812/",
    "coupon": null,
-   "diff_pct": -14.1,
+   "diff_pct": -14.0,
    "avg2026": 533,
    "threshold": 480,
    "owner": "jasper"
@@ -101,7 +101,7 @@
    "shop": "Shopvoorgezondheid.nl",
    "url": "https://www.beslist.nl/p/innolux-mesa-mega-led-daglichtlamp-extra-groot-10-000-lux/286/6420611984805/",
    "coupon": null,
-   "diff_pct": -13.8,
+   "diff_pct": -13.7,
    "avg2026": 383,
    "threshold": 345,
    "owner": "jasper"
@@ -130,8 +130,8 @@
    "group_id": "pan",
    "status": "Normaal",
    "best": 119.0,
-   "shop": "bol. Plaza",
-   "url": "https://www.kieskeurig.nl/pan/product/3525502-demeyere-apollo-conische-sauteuse-20-cm-gratis-cuisipro-duoklopper",
+   "shop": "Braadbaas.nl",
+   "url": "https://www.beslist.nl/p/demeyere-apollo-conische-sauteuse-20cm-duoklopper/165/5412191000410/",
    "coupon": null,
    "diff_pct": -4.4,
    "avg2026": 124,
@@ -151,7 +151,7 @@
    "coupon": null,
    "diff_pct": -1.9,
    "avg2026": 855,
-   "threshold": 770,
+   "threshold": 769,
    "owner": "gedeeld"
   },
   {
@@ -179,7 +179,7 @@
    "status": "Normaal",
    "best": 999.0,
    "shop": "Correct.nl",
-   "url": "https://www.beslist.nl/p/klipsch-flexus-core-300-soundbar-zwart/655/0743878066708/",
+   "url": "https://www.beslist.nl/p/klipsch-flexus-core-300-walnoot-5-1-2-kanaals-dolby-atmos-soundbar/655/0743878067132/",
    "coupon": null,
    "diff_pct": -0.8,
    "avg2026": 1007,
@@ -229,8 +229,8 @@
    "shop": "HelloTV",
    "url": "https://www.kieskeurig.nl/soundbar/product/57043127-sonos-beam-ultra-zwart-7-1-2-kanalen",
    "coupon": null,
-   "diff_pct": 0.6,
-   "avg2026": 685,
+   "diff_pct": 0.7,
+   "avg2026": 684,
    "threshold": 616,
    "owner": "gedeeld"
   },
@@ -245,9 +245,9 @@
    "shop": "Coolblue.nl",
    "url": "https://www.kieskeurig.nl/soundbar/product/52197797-bose-lifestyle-ultra-soundbar-zwart",
    "coupon": null,
-   "diff_pct": 1.8,
-   "avg2026": 981,
-   "threshold": 883,
+   "diff_pct": 1.9,
+   "avg2026": 980,
+   "threshold": 882,
    "owner": "gedeeld"
   },
   {
