@@ -1,8 +1,8 @@
 {
  "name": "BF Deals",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
- "deals": 2,
+ "deals": 3,
  "groups": [
   {
    "id": "soundbar",
@@ -33,14 +33,30 @@
    "group": "Light therapy lamps",
    "group_id": "sad",
    "status": "Deal",
-   "best": 119.36,
-   "shop": "Galaxus.nl",
+   "best": 119.41,
+   "shop": "Amazon Partners",
    "url": "https://www.beslist.nl/p/beurer-tl-85-sfeer-energielicht-led/286/6970229250293/",
    "coupon": null,
-   "diff_pct": -15.6,
+   "diff_pct": -15.3,
    "avg2026": 141,
    "threshold": 127,
    "owner": "jasper"
+  },
+  {
+   "product": "flexus_300",
+   "name": "Flexus Core 300",
+   "full_name": "Klipsch Flexus Core 300",
+   "group": "Speakers",
+   "group_id": "soundbar",
+   "status": "Deal",
+   "best": 869.0,
+   "shop": "Galaxus.nl",
+   "url": "https://www.beslist.nl/p/klipsch-flexus-core-300-soundbar-zwart/655/0743878066708/",
+   "coupon": null,
+   "diff_pct": -13.6,
+   "avg2026": 1005,
+   "threshold": 905,
+   "owner": "gedeeld"
   },
   {
    "product": "shark_cryoglow",
@@ -53,25 +69,9 @@
    "shop": "SharkNinja NL",
    "url": "https://www.sharkninja.nl/shark-cryoglow-led-masker-met-under-eye-cooling-ijsblauw/FW312EU.html",
    "coupon": null,
-   "diff_pct": -10.2,
+   "diff_pct": -10.1,
    "avg2026": 255,
    "threshold": 229,
-   "owner": "gedeeld"
-  },
-  {
-   "product": "flexus_300",
-   "name": "Flexus Core 300",
-   "full_name": "Klipsch Flexus Core 300",
-   "group": "Speakers",
-   "group_id": "soundbar",
-   "status": "Scherp",
-   "best": 915.99,
-   "shop": "Beamer-Discount.de",
-   "url": "https://geizhals.eu/klipsch-flexus-core-300-a3294317.html",
-   "coupon": null,
-   "diff_pct": -8.9,
-   "avg2026": 1006,
-   "threshold": 905,
    "owner": "gedeeld"
   },
   {
@@ -85,7 +85,7 @@
    "shop": "cookandsizzle.com",
    "url": "https://www.cookandsizzle.com/nl-nl/products/demeyere-apollo-7-conische-sauteuse-28-cm",
    "coupon": null,
-   "diff_pct": -7.6,
+   "diff_pct": -7.7,
    "avg2026": 185,
    "threshold": 167,
    "owner": "jasper"
@@ -114,8 +114,8 @@
    "group_id": "pan",
    "status": "Normaal",
    "best": 119.0,
-   "shop": "bol. Plaza",
-   "url": "https://www.kieskeurig.nl/bakvorm/product/3525502-demeyere-apollo-conische-sauteuse-20-cm-gratis-cuisipro-duoklopper",
+   "shop": "Braadbaas.nl",
+   "url": "https://www.beslist.nl/p/demeyere-apollo-conische-sauteuse-20cm-duoklopper/165/5412191000410/",
    "coupon": null,
    "diff_pct": -4.4,
    "avg2026": 124,
@@ -134,7 +134,7 @@
    "url": "https://www.kieskeurig.be/soundbar/product/51627359-harmankardon-hkench1100blkep-soundbar-luidspreker-zwart-5-1-4-kanalen-315-w",
    "coupon": null,
    "diff_pct": -1.7,
-   "avg2026": 721,
+   "avg2026": 722,
    "threshold": 649,
    "owner": "gedeeld"
   },
@@ -149,7 +149,7 @@
    "shop": "bol. Plaza",
    "url": "https://www.kieskeurig.nl/energy_light/product/13299635-innolux-mesa-mega-led",
    "coupon": null,
-   "diff_pct": -1.0,
+   "diff_pct": -0.9,
    "avg2026": 383,
    "threshold": 344,
    "owner": "jasper"
@@ -182,8 +182,8 @@
    "url": "https://www.kieskeurig.nl/soundbar/product/51533010-sonos-arc-ultra-zwart",
    "coupon": null,
    "diff_pct": -0.2,
-   "avg2026": 851,
-   "threshold": 766,
+   "avg2026": 850,
+   "threshold": 765,
    "owner": "gedeeld"
   },
   {
@@ -219,22 +219,6 @@
    "owner": "gedeeld"
   },
   {
-   "product": "innolux_supernova",
-   "name": "Supernova",
-   "full_name": "Innolux Supernova LED daglichtlamp",
-   "group": "Light therapy lamps",
-   "group_id": "sad",
-   "status": "Normaal",
-   "best": 539.0,
-   "shop": "bol. Plaza",
-   "url": "https://www.kieskeurig.nl/energy_light/product/12810036-innolux-supernova-led-daglichtlamp",
-   "coupon": null,
-   "diff_pct": 1.5,
-   "avg2026": 531,
-   "threshold": 478,
-   "owner": "jasper"
-  },
-  {
    "product": "apollo_24",
    "name": "Apollo 24 cm",
    "full_name": "Demeyere Apollo 7 conische sauteuse 24 cm",
@@ -263,8 +247,24 @@
    "coupon": null,
    "diff_pct": 3.4,
    "avg2026": 966,
-   "threshold": 870,
+   "threshold": 869,
    "owner": "gedeeld"
+  },
+  {
+   "product": "innolux_supernova",
+   "name": "Supernova",
+   "full_name": "Innolux Supernova LED daglichtlamp",
+   "group": "Light therapy lamps",
+   "group_id": "sad",
+   "status": "Geen prijs",
+   "best": null,
+   "shop": null,
+   "url": null,
+   "coupon": null,
+   "diff_pct": null,
+   "avg2026": 530,
+   "threshold": 477,
+   "owner": "jasper"
   }
  ]
 }
