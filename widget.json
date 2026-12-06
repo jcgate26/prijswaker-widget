@@ -1,6 +1,6 @@
 {
  "name": "BF Deals",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
  "deals": 3,
  "groups": [
@@ -37,7 +37,7 @@
    "shop": "Amazon Partners",
    "url": "https://www.beslist.nl/p/beurer-tl-85-sfeer-energielicht-led/286/6970229250293/",
    "coupon": null,
-   "diff_pct": -15.3,
+   "diff_pct": -15.2,
    "avg2026": 141,
    "threshold": 127,
    "owner": "jasper"
@@ -53,9 +53,9 @@
    "shop": "Galaxus.nl",
    "url": "https://www.beslist.nl/p/klipsch-flexus-core-300-soundbar-zwart/655/0743878066708/",
    "coupon": null,
-   "diff_pct": -13.6,
+   "diff_pct": -13.5,
    "avg2026": 1005,
-   "threshold": 905,
+   "threshold": 904,
    "owner": "gedeeld"
   },
   {
@@ -85,7 +85,7 @@
    "shop": "cookandsizzle.com",
    "url": "https://www.cookandsizzle.com/nl-nl/products/demeyere-apollo-7-conische-sauteuse-28-cm",
    "coupon": null,
-   "diff_pct": -7.7,
+   "diff_pct": -7.6,
    "avg2026": 185,
    "threshold": 167,
    "owner": "jasper"
@@ -133,9 +133,9 @@
    "shop": "art & craft",
    "url": "https://www.kieskeurig.be/soundbar/product/51627359-harmankardon-hkench1100blkep-soundbar-luidspreker-zwart-5-1-4-kanalen-315-w",
    "coupon": null,
-   "diff_pct": -1.7,
+   "diff_pct": -1.8,
    "avg2026": 722,
-   "threshold": 649,
+   "threshold": 650,
    "owner": "gedeeld"
   },
   {
@@ -150,7 +150,7 @@
    "url": "https://www.kieskeurig.nl/energy_light/product/13299635-innolux-mesa-mega-led",
    "coupon": null,
    "diff_pct": -0.9,
-   "avg2026": 383,
+   "avg2026": 382,
    "threshold": 344,
    "owner": "jasper"
   },
@@ -181,7 +181,7 @@
    "shop": "HelloTV",
    "url": "https://www.kieskeurig.nl/soundbar/product/51533010-sonos-arc-ultra-zwart",
    "coupon": null,
-   "diff_pct": -0.2,
+   "diff_pct": -0.1,
    "avg2026": 850,
    "threshold": 765,
    "owner": "gedeeld"
@@ -245,9 +245,9 @@
    "shop": "Coolblue.nl",
    "url": "https://www.kieskeurig.nl/soundbar/product/52197797-bose-lifestyle-ultra-soundbar-zwart",
    "coupon": null,
-   "diff_pct": 3.4,
-   "avg2026": 966,
-   "threshold": 869,
+   "diff_pct": 3.5,
+   "avg2026": 965,
+   "threshold": 868,
    "owner": "gedeeld"
   },
   {
