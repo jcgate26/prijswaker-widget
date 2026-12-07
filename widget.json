@@ -1,8 +1,8 @@
 {
  "name": "BF Deals",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
- "deals": 3,
+ "deals": 2,
  "groups": [
   {
    "id": "soundbar",
@@ -27,22 +27,6 @@
  ],
  "items": [
   {
-   "product": "beurer_tl85",
-   "name": "Beurer TL 85",
-   "full_name": "Beurer TL 85 daglichtlamp",
-   "group": "Light therapy lamps",
-   "group_id": "sad",
-   "status": "Deal",
-   "best": 119.41,
-   "shop": "Amazon Partners",
-   "url": "https://www.beslist.nl/p/beurer-tl-85-sfeer-energielicht-led/286/6970229250293/",
-   "coupon": null,
-   "diff_pct": -15.2,
-   "avg2026": 141,
-   "threshold": 127,
-   "owner": "jasper"
-  },
-  {
    "product": "flexus_300",
    "name": "Flexus Core 300",
    "full_name": "Klipsch Flexus Core 300",
@@ -54,7 +38,7 @@
    "url": "https://www.beslist.nl/p/klipsch-flexus-core-300-soundbar-zwart/655/0743878066708/",
    "coupon": null,
    "diff_pct": -13.5,
-   "avg2026": 1005,
+   "avg2026": 1004,
    "threshold": 904,
    "owner": "gedeeld"
   },
@@ -105,6 +89,38 @@
    "avg2026": 301,
    "threshold": 271,
    "owner": "gedeeld"
+  },
+  {
+   "product": "lifestyle_ultra",
+   "name": "Lifestyle Ultra",
+   "full_name": "Bose Lifestyle Ultra Soundbar",
+   "group": "Speakers",
+   "group_id": "soundbar",
+   "status": "Scherp",
+   "best": 899.0,
+   "shop": "Coolblue.nl",
+   "url": "https://www.kieskeurig.nl/soundbar/product/52197797-bose-lifestyle-ultra-soundbar-zwart",
+   "coupon": null,
+   "diff_pct": -6.8,
+   "avg2026": 964,
+   "threshold": 868,
+   "owner": "gedeeld"
+  },
+  {
+   "product": "beurer_tl85",
+   "name": "Beurer TL 85",
+   "full_name": "Beurer TL 85 daglichtlamp",
+   "group": "Light therapy lamps",
+   "group_id": "sad",
+   "status": "Normaal",
+   "best": 110.0,
+   "shop": "bol.",
+   "url": "https://www.kieskeurig.nl/energy_light/product/40637724-beurer-tl-85-daglichtlamp",
+   "coupon": null,
+   "diff_pct": -4.9,
+   "avg2026": 116,
+   "threshold": 104,
+   "owner": "jasper"
   },
   {
    "product": "apollo_20",
@@ -197,7 +213,7 @@
    "shop": "CurrentBody NL",
    "url": "https://www.currentbody.nl/products/currentbody-skin-led-light-therapy-mask-series-2",
    "coupon": null,
-   "diff_pct": 0.0,
+   "diff_pct": -0.0,
    "avg2026": 450,
    "threshold": 405,
    "owner": "gedeeld"
@@ -235,22 +251,6 @@
    "owner": "jasper"
   },
   {
-   "product": "lifestyle_ultra",
-   "name": "Lifestyle Ultra",
-   "full_name": "Bose Lifestyle Ultra Soundbar",
-   "group": "Speakers",
-   "group_id": "soundbar",
-   "status": "Normaal",
-   "best": 999.0,
-   "shop": "Coolblue.nl",
-   "url": "https://www.kieskeurig.nl/soundbar/product/52197797-bose-lifestyle-ultra-soundbar-zwart",
-   "coupon": null,
-   "diff_pct": 3.5,
-   "avg2026": 965,
-   "threshold": 868,
-   "owner": "gedeeld"
-  },
-  {
    "product": "innolux_supernova",
    "name": "Supernova",
    "full_name": "Innolux Supernova LED daglichtlamp",
@@ -262,7 +262,7 @@
    "url": null,
    "coupon": null,
    "diff_pct": null,
-   "avg2026": 530,
+   "avg2026": 529,
    "threshold": 477,
    "owner": "jasper"
   }
