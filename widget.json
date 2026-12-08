@@ -1,6 +1,6 @@
 {
  "name": "BF Deals",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
  "deals": 2,
  "groups": [
@@ -85,7 +85,7 @@
    "shop": "Amazon",
    "url": "https://www.kieskeurig.nl/gezichtsverzorgingstool/product/52159084-therabody-theraface-mask-glo-stimulator-gezicht-wit",
    "coupon": null,
-   "diff_pct": -7.4,
+   "diff_pct": -7.3,
    "avg2026": 301,
    "threshold": 271,
    "owner": "gedeeld"
@@ -101,9 +101,9 @@
    "shop": "Coolblue.nl",
    "url": "https://www.kieskeurig.nl/soundbar/product/52197797-bose-lifestyle-ultra-soundbar-zwart",
    "coupon": null,
-   "diff_pct": -6.8,
-   "avg2026": 964,
-   "threshold": 868,
+   "diff_pct": -6.7,
+   "avg2026": 963,
+   "threshold": 867,
    "owner": "gedeeld"
   },
   {
@@ -213,7 +213,7 @@
    "shop": "CurrentBody NL",
    "url": "https://www.currentbody.nl/products/currentbody-skin-led-light-therapy-mask-series-2",
    "coupon": null,
-   "diff_pct": -0.0,
+   "diff_pct": 0.0,
    "avg2026": 450,
    "threshold": 405,
    "owner": "gedeeld"
@@ -263,7 +263,7 @@
    "coupon": null,
    "diff_pct": null,
    "avg2026": 529,
-   "threshold": 477,
+   "threshold": 476,
    "owner": "jasper"
   }
  ]
