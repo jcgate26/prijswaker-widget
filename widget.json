@@ -1,6 +1,6 @@
 {
  "name": "BF Deals",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
  "deals": 2,
  "groups": [
@@ -37,9 +37,9 @@
    "shop": "Galaxus.nl",
    "url": "https://www.beslist.nl/p/klipsch-flexus-core-300-soundbar-zwart/655/0743878066708/",
    "coupon": null,
-   "diff_pct": -13.5,
+   "diff_pct": -13.4,
    "avg2026": 1004,
-   "threshold": 904,
+   "threshold": 903,
    "owner": "gedeeld"
   },
   {
@@ -101,9 +101,9 @@
    "shop": "Coolblue.nl",
    "url": "https://www.kieskeurig.nl/soundbar/product/52197797-bose-lifestyle-ultra-soundbar-zwart",
    "coupon": null,
-   "diff_pct": -6.7,
+   "diff_pct": -6.6,
    "avg2026": 963,
-   "threshold": 867,
+   "threshold": 866,
    "owner": "gedeeld"
   },
   {
@@ -149,7 +149,7 @@
    "shop": "art & craft",
    "url": "https://www.kieskeurig.be/soundbar/product/51627359-harmankardon-hkench1100blkep-soundbar-luidspreker-zwart-5-1-4-kanalen-315-w",
    "coupon": null,
-   "diff_pct": -1.8,
+   "diff_pct": -1.9,
    "avg2026": 722,
    "threshold": 650,
    "owner": "gedeeld"
@@ -197,9 +197,9 @@
    "shop": "HelloTV",
    "url": "https://www.kieskeurig.nl/soundbar/product/51533010-sonos-arc-ultra-zwart",
    "coupon": null,
-   "diff_pct": -0.1,
-   "avg2026": 850,
-   "threshold": 765,
+   "diff_pct": -0.0,
+   "avg2026": 849,
+   "threshold": 764,
    "owner": "gedeeld"
   },
   {
@@ -262,7 +262,7 @@
    "url": null,
    "coupon": null,
    "diff_pct": null,
-   "avg2026": 529,
+   "avg2026": 528,
    "threshold": 476,
    "owner": "jasper"
   }
