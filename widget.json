@@ -1,6 +1,6 @@
 {
  "name": "BF Deals",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
  "deals": 2,
  "groups": [
@@ -27,6 +27,22 @@
  ],
  "items": [
   {
+   "product": "shark_cryoglow",
+   "name": "Shark CryoGlow",
+   "full_name": "Shark CryoGlow LED-masker met Under-Eye-Cooling (FW312EU)",
+   "group": "LED face masks",
+   "group_id": "skinmask",
+   "status": "Deal",
+   "best": 219.0,
+   "shop": "Coolblue.nl",
+   "url": "https://www.kieskeurig.nl/gezichtsverzorgingstool/product/52125933-shark-cryoglow-huidverzorgingapparatuur-lichttherapie-voor-de-huid-lila",
+   "coupon": null,
+   "diff_pct": -13.9,
+   "avg2026": 255,
+   "threshold": 229,
+   "owner": "gedeeld"
+  },
+  {
    "product": "flexus_300",
    "name": "Flexus Core 300",
    "full_name": "Klipsch Flexus Core 300",
@@ -35,27 +51,11 @@
    "status": "Deal",
    "best": 869.0,
    "shop": "Galaxus.nl",
-   "url": "https://www.beslist.nl/p/klipsch-flexus-core-300-soundbar-zwart/655/0743878066708/",
+   "url": "https://www.galaxus.nl/en/s1/producttype/toplist/brand/sound-bars-1902/klipsch-869",
    "coupon": null,
    "diff_pct": -13.4,
    "avg2026": 1003,
    "threshold": 903,
-   "owner": "gedeeld"
-  },
-  {
-   "product": "shark_cryoglow",
-   "name": "Shark CryoGlow",
-   "full_name": "Shark CryoGlow LED-masker met Under-Eye-Cooling (FW312EU)",
-   "group": "LED face masks",
-   "group_id": "skinmask",
-   "status": "Deal",
-   "best": 229.0,
-   "shop": "SharkNinja NL",
-   "url": "https://www.sharkninja.nl/shark-cryoglow-led-masker-met-under-eye-cooling-ijsblauw/FW312EU.html",
-   "coupon": null,
-   "diff_pct": -10.1,
-   "avg2026": 255,
-   "threshold": 229,
    "owner": "gedeeld"
   },
   {
@@ -69,7 +69,7 @@
    "shop": "cookandsizzle.com",
    "url": "https://www.cookandsizzle.com/nl-nl/products/demeyere-apollo-7-conische-sauteuse-28-cm",
    "coupon": null,
-   "diff_pct": -7.6,
+   "diff_pct": -7.7,
    "avg2026": 185,
    "threshold": 167,
    "owner": "jasper"
@@ -85,42 +85,10 @@
    "shop": "Coolblue.nl",
    "url": "https://www.kieskeurig.nl/soundbar/product/52197797-bose-lifestyle-ultra-soundbar-zwart",
    "coupon": null,
-   "diff_pct": -6.6,
-   "avg2026": 962,
-   "threshold": 866,
+   "diff_pct": -6.5,
+   "avg2026": 961,
+   "threshold": 865,
    "owner": "gedeeld"
-  },
-  {
-   "product": "theraface_glo",
-   "name": "TheraFace Glo",
-   "full_name": "Therabody TheraFace Mask Glo",
-   "group": "LED face masks",
-   "group_id": "skinmask",
-   "status": "Scherp",
-   "best": 281.78,
-   "shop": "bol. Plaza",
-   "url": "https://www.kieskeurig.nl/gezichtsverzorgingstool/product/52159084-therabody-theraface-mask-glo-stimulator-gezicht-wit",
-   "coupon": null,
-   "diff_pct": -6.4,
-   "avg2026": 301,
-   "threshold": 271,
-   "owner": "gedeeld"
-  },
-  {
-   "product": "apollo_20",
-   "name": "Apollo 20 cm",
-   "full_name": "Demeyere Apollo 7 conische sauteuse 20 cm",
-   "group": "Demeyere Apollo 7",
-   "group_id": "pan",
-   "status": "Scherp",
-   "best": 117.0,
-   "shop": "art & craft",
-   "url": "https://www.kieskeurig.be/pan/product/3306426-demeyere-apollo-conische-sauteuse-zonder-deksel-20-cm",
-   "coupon": null,
-   "diff_pct": -6.0,
-   "avg2026": 124,
-   "threshold": 112,
-   "owner": "jasper"
   },
   {
    "product": "beurer_tl85",
@@ -133,9 +101,25 @@
    "shop": "Amazon",
    "url": "https://www.kieskeurig.nl/energy_light/product/40637724-beurer-tl-85-daglichtlamp",
    "coupon": null,
-   "diff_pct": -4.9,
+   "diff_pct": -4.8,
    "avg2026": 116,
    "threshold": 104,
+   "owner": "jasper"
+  },
+  {
+   "product": "apollo_20",
+   "name": "Apollo 20 cm",
+   "full_name": "Demeyere Apollo 7 conische sauteuse 20 cm",
+   "group": "Demeyere Apollo 7",
+   "group_id": "pan",
+   "status": "Normaal",
+   "best": 119.0,
+   "shop": "bol. Plaza",
+   "url": "https://www.kieskeurig.nl/pan/product/3306426-demeyere-apollo-conische-sauteuse-zonder-deksel-20-cm",
+   "coupon": null,
+   "diff_pct": -4.3,
+   "avg2026": 124,
+   "threshold": 112,
    "owner": "jasper"
   },
   {
@@ -151,7 +135,23 @@
    "coupon": null,
    "diff_pct": -1.9,
    "avg2026": 723,
-   "threshold": 650,
+   "threshold": 651,
+   "owner": "gedeeld"
+  },
+  {
+   "product": "theraface_glo",
+   "name": "TheraFace Glo",
+   "full_name": "Therabody TheraFace Mask Glo",
+   "group": "LED face masks",
+   "group_id": "skinmask",
+   "status": "Normaal",
+   "best": 297.67,
+   "shop": "Galaxus.nl",
+   "url": "https://www.beslist.nl/p/therabody-theraface-mask-glo-led-gezichtsmasker-rood-licht-therapie-rood-infrarood-blauw-licht/286/0840295409696/",
+   "coupon": null,
+   "diff_pct": -1.1,
+   "avg2026": 301,
+   "threshold": 271,
    "owner": "gedeeld"
   },
   {
@@ -187,22 +187,6 @@
    "owner": "gedeeld"
   },
   {
-   "product": "arc_ultra",
-   "name": "Arc Ultra",
-   "full_name": "Sonos Arc Ultra",
-   "group": "Speakers",
-   "group_id": "soundbar",
-   "status": "Normaal",
-   "best": 849.0,
-   "shop": "HelloTV",
-   "url": "https://www.kieskeurig.nl/soundbar/product/51533010-sonos-arc-ultra-zwart",
-   "coupon": null,
-   "diff_pct": 0.0,
-   "avg2026": 849,
-   "threshold": 764,
-   "owner": "gedeeld"
-  },
-  {
    "product": "cb_series2",
    "name": "CurrentBody S2",
    "full_name": "CurrentBody Skin LED Light Therapy Mask Series 2",
@@ -235,6 +219,22 @@
    "owner": "gedeeld"
   },
   {
+   "product": "arc_ultra",
+   "name": "Arc Ultra",
+   "full_name": "Sonos Arc Ultra",
+   "group": "Speakers",
+   "group_id": "soundbar",
+   "status": "Normaal",
+   "best": 849.0,
+   "shop": "HelloTV",
+   "url": "https://www.kieskeurig.nl/soundbar/product/51533010-sonos-arc-ultra-zwart",
+   "coupon": null,
+   "diff_pct": 0.1,
+   "avg2026": 849,
+   "threshold": 764,
+   "owner": "gedeeld"
+  },
+  {
    "product": "apollo_24",
    "name": "Apollo 24 cm",
    "full_name": "Demeyere Apollo 7 conische sauteuse 24 cm",
@@ -262,7 +262,7 @@
    "url": null,
    "coupon": null,
    "diff_pct": null,
-   "avg2026": 528,
+   "avg2026": 527,
    "threshold": 475,
    "owner": "jasper"
   }
