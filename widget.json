@@ -1,6 +1,6 @@
 {
  "name": "BF Deals",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
  "deals": 2,
  "groups": [
@@ -37,7 +37,7 @@
    "shop": "SharkNinja.nl",
    "url": "https://www.kieskeurig.nl/gezichtsverzorgingstool/product/52125933-shark-cryoglow-huidverzorgingapparatuur-lichttherapie-voor-de-huid-lila",
    "coupon": "XMAS15",
-   "diff_pct": -23.0,
+   "diff_pct": -22.9,
    "avg2026": 254,
    "threshold": 228,
    "owner": "gedeeld"
@@ -51,7 +51,7 @@
    "status": "Deal",
    "best": 899.0,
    "shop": "Art & Craft",
-   "url": "https://www.kieskeurig.nl/home_cinema_set/product/72646825-klipsch-flexus-core-300-zilver-5-1-2-kanalen",
+   "url": "https://www.beslist.nl/p/klipsch-flexus-core-300-zilver-walnoot/655/0743878067132/",
    "coupon": null,
    "diff_pct": -10.1,
    "avg2026": 1000,
@@ -75,6 +75,22 @@
    "owner": "gedeeld"
   },
   {
+   "product": "enchant_1100",
+   "name": "Enchant 1100",
+   "full_name": "Harman Kardon Enchant 1100",
+   "group": "Speakers",
+   "group_id": "soundbar",
+   "status": "Scherp",
+   "best": 681.0,
+   "shop": "art & craft",
+   "url": "https://www.kieskeurig.be/soundbar/product/51627359-harmankardon-hkench1100blkep-soundbar-luidspreker-zwart-5-1-4-kanalen-315-w",
+   "coupon": null,
+   "diff_pct": -6.1,
+   "avg2026": 725,
+   "threshold": 652,
+   "owner": "gedeeld"
+  },
+  {
    "product": "lifestyle_ultra",
    "name": "Lifestyle Ultra",
    "full_name": "Bose Lifestyle Ultra Soundbar",
@@ -82,12 +98,12 @@
    "group_id": "soundbar",
    "status": "Scherp",
    "best": 899.0,
-   "shop": "Coolblue.nl",
+   "shop": "bol.",
    "url": "https://www.kieskeurig.nl/soundbar/product/52197797-bose-lifestyle-ultra-soundbar-zwart",
    "coupon": null,
-   "diff_pct": -5.9,
+   "diff_pct": -5.8,
    "avg2026": 955,
-   "threshold": 860,
+   "threshold": 859,
    "owner": "gedeeld"
   },
   {
@@ -118,7 +134,7 @@
    "url": "https://www.kieskeurig.nl/soundbar/product/51533010-sonos-arc-ultra-zwart",
    "coupon": null,
    "diff_pct": -5.5,
-   "avg2026": 846,
+   "avg2026": 845,
    "threshold": 761,
    "owner": "gedeeld"
   },
@@ -137,22 +153,6 @@
    "avg2026": 124,
    "threshold": 112,
    "owner": "jasper"
-  },
-  {
-   "product": "enchant_1100",
-   "name": "Enchant 1100",
-   "full_name": "Harman Kardon Enchant 1100",
-   "group": "Speakers",
-   "group_id": "soundbar",
-   "status": "Normaal",
-   "best": 709.0,
-   "shop": "art & craft",
-   "url": "https://www.kieskeurig.be/soundbar/product/51627359-harmankardon-hkench1100blkep-soundbar-luidspreker-zwart-5-1-4-kanalen-315-w",
-   "coupon": null,
-   "diff_pct": -2.2,
-   "avg2026": 725,
-   "threshold": 652,
-   "owner": "gedeeld"
   },
   {
    "product": "innolux_mesa_mega",
@@ -219,6 +219,22 @@
    "owner": "gedeeld"
   },
   {
+   "product": "beurer_tl85",
+   "name": "Beurer TL 85",
+   "full_name": "Beurer TL 85 daglichtlamp",
+   "group": "Light therapy lamps",
+   "group_id": "sad",
+   "status": "Normaal",
+   "best": 117.8,
+   "shop": "Amazon",
+   "url": "https://www.kieskeurig.nl/energy_light/product/40637724-beurer-tl-85-daglichtlamp",
+   "coupon": null,
+   "diff_pct": 2.1,
+   "avg2026": 115,
+   "threshold": 104,
+   "owner": "jasper"
+  },
+  {
    "product": "apollo_24",
    "name": "Apollo 24 cm",
    "full_name": "Demeyere Apollo 7 conische sauteuse 24 cm",
@@ -235,22 +251,6 @@
    "owner": "jasper"
   },
   {
-   "product": "beurer_tl85",
-   "name": "Beurer TL 85",
-   "full_name": "Beurer TL 85 daglichtlamp",
-   "group": "Light therapy lamps",
-   "group_id": "sad",
-   "status": "Normaal",
-   "best": 118.22,
-   "shop": "Amazon",
-   "url": "https://www.kieskeurig.nl/energy_light/product/40637724-beurer-tl-85-daglichtlamp",
-   "coupon": null,
-   "diff_pct": 2.4,
-   "avg2026": 115,
-   "threshold": 104,
-   "owner": "jasper"
-  },
-  {
    "product": "innolux_supernova",
    "name": "Supernova",
    "full_name": "Innolux Supernova LED daglichtlamp",
@@ -262,7 +262,7 @@
    "url": null,
    "coupon": null,
    "diff_pct": null,
-   "avg2026": 524,
+   "avg2026": 523,
    "threshold": 471,
    "owner": "jasper"
   }
