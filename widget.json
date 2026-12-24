@@ -1,6 +1,6 @@
 {
  "name": "BF Deals",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
  "deals": 1,
  "groups": [
@@ -35,27 +35,11 @@
    "status": "Deal",
    "best": 899.0,
    "shop": "Art & Craft",
-   "url": "https://www.beslist.nl/p/klipsch-flexus-core-300-walnoot-5-1-2-kanaals-dolby-atmos-soundbar/655/0743878067132/",
+   "url": "https://www.beslist.nl/p/klipsch-flexus-core-300-zilver-walnoot/655/0743878067132/",
    "coupon": null,
    "diff_pct": -10.0,
    "avg2026": 999,
    "threshold": 899,
-   "owner": "gedeeld"
-  },
-  {
-   "product": "enchant_1100",
-   "name": "Enchant 1100",
-   "full_name": "Harman Kardon Enchant 1100",
-   "group": "Speakers",
-   "group_id": "soundbar",
-   "status": "Scherp",
-   "best": 654.0,
-   "shop": "art & craft",
-   "url": "https://www.kieskeurig.be/soundbar/product/51627359-harmankardon-hkench1100blkep-soundbar-luidspreker-zwart-5-1-4-kanalen-315-w",
-   "coupon": null,
-   "diff_pct": -9.8,
-   "avg2026": 725,
-   "threshold": 653,
    "owner": "gedeeld"
   },
   {
@@ -69,8 +53,8 @@
    "shop": "SharkNinja.nl",
    "url": "https://www.kieskeurig.nl/gezichtsverzorgingstool/product/52125933-shark-cryoglow-huidverzorgingapparatuur-lichttherapie-voor-de-huid-lila",
    "coupon": null,
-   "diff_pct": -9.3,
-   "avg2026": 254,
+   "diff_pct": -9.2,
+   "avg2026": 253,
    "threshold": 228,
    "owner": "gedeeld"
   },
@@ -87,7 +71,23 @@
    "coupon": null,
    "diff_pct": -6.6,
    "avg2026": 953,
-   "threshold": 858,
+   "threshold": 857,
+   "owner": "gedeeld"
+  },
+  {
+   "product": "enchant_1100",
+   "name": "Enchant 1100",
+   "full_name": "Harman Kardon Enchant 1100",
+   "group": "Speakers",
+   "group_id": "soundbar",
+   "status": "Scherp",
+   "best": 681.0,
+   "shop": "art & craft",
+   "url": "https://www.kieskeurig.be/soundbar/product/51627359-harmankardon-hkench1100blkep-soundbar-luidspreker-zwart-5-1-4-kanalen-315-w",
+   "coupon": null,
+   "diff_pct": -6.1,
+   "avg2026": 726,
+   "threshold": 653,
    "owner": "gedeeld"
   },
   {
@@ -117,9 +117,9 @@
    "shop": "cookandsizzle.com",
    "url": "https://www.cookandsizzle.com/nl-nl/products/demeyere-apollo-7-conische-sauteuse-28-cm",
    "coupon": null,
-   "diff_pct": -5.7,
+   "diff_pct": -5.8,
    "avg2026": 186,
-   "threshold": 167,
+   "threshold": 168,
    "owner": "jasper"
   },
   {
@@ -134,7 +134,7 @@
    "url": "https://www.kieskeurig.be/soundbar/product/51533010-sonos-arc-ultra-zwart",
    "coupon": null,
    "diff_pct": -5.5,
-   "avg2026": 845,
+   "avg2026": 844,
    "threshold": 760,
    "owner": "gedeeld"
   },
@@ -165,7 +165,7 @@
    "shop": "Douglas",
    "url": "https://www.kieskeurig.nl/gezichtsverzorgingstool/product/52159084-therabody-theraface-mask-glo-stimulator-gezicht-wit",
    "coupon": null,
-   "diff_pct": -3.7,
+   "diff_pct": -3.6,
    "avg2026": 300,
    "threshold": 270,
    "owner": "gedeeld"
@@ -198,8 +198,8 @@
    "url": "https://www.kieskeurig.nl/soundbar/product/57043127-sonos-beam-ultra-zwart-7-1-2-kanalen",
    "coupon": null,
    "diff_pct": -0.2,
-   "avg2026": 691,
-   "threshold": 622,
+   "avg2026": 690,
+   "threshold": 621,
    "owner": "gedeeld"
   },
   {
@@ -262,7 +262,7 @@
    "url": "https://www.kieskeurig.nl/stoel/product/12810036-innolux-supernova-led-daglichtlamp",
    "coupon": null,
    "diff_pct": 3.2,
-   "avg2026": 523,
+   "avg2026": 522,
    "threshold": 470,
    "owner": "jasper"
   }
