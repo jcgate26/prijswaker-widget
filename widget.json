@@ -1,6 +1,6 @@
 {
  "name": "BF Deals",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
  "deals": 1,
  "groups": [
@@ -85,7 +85,7 @@
    "shop": "Joybuy.nl",
    "url": "https://www.kieskeurig.nl/soundbar/product/52197797-bose-lifestyle-ultra-soundbar-zwart",
    "coupon": null,
-   "diff_pct": -6.5,
+   "diff_pct": -6.4,
    "avg2026": 951,
    "threshold": 856,
    "owner": "gedeeld"
@@ -134,7 +134,7 @@
    "url": "https://www.kieskeurig.be/soundbar/product/51533010-sonos-arc-ultra-zwart",
    "coupon": null,
    "diff_pct": -5.4,
-   "avg2026": 844,
+   "avg2026": 843,
    "threshold": 759,
    "owner": "gedeeld"
   },
@@ -146,7 +146,7 @@
    "group_id": "sad",
    "status": "Normaal",
    "best": 110.0,
-   "shop": "bol.",
+   "shop": "Amazon",
    "url": "https://www.kieskeurig.nl/energy_light/product/40637724-beurer-tl-85-daglichtlamp",
    "coupon": null,
    "diff_pct": -4.6,
@@ -245,7 +245,7 @@
    "shop": "bol. Plaza",
    "url": "https://www.kieskeurig.nl/stoel/product/12810036-innolux-supernova-led-daglichtlamp",
    "coupon": null,
-   "diff_pct": 3.4,
+   "diff_pct": 3.5,
    "avg2026": 521,
    "threshold": 469,
    "owner": "jasper"
@@ -261,7 +261,7 @@
    "shop": "Zwilling NL",
    "url": "https://www.zwilling.com/nl/demeyere-apollo-7-conische-sauspan-28-cm-%2F-48-l-40850-224-0/40850-224-0.html",
    "coupon": null,
-   "diff_pct": 23.0,
+   "diff_pct": 22.9,
    "avg2026": 186,
    "threshold": 168,
    "owner": "jasper"
