@@ -1,6 +1,6 @@
 {
  "name": "BF Deals",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
  "deals": 1,
  "groups": [
@@ -51,11 +51,27 @@
    "status": "Scherp",
    "best": 899.0,
    "shop": "Art & Craft",
-   "url": "https://www.kieskeurig.nl/home_cinema_set/product/72646825-klipsch-flexus-core-300-zilver-5-1-2-kanalen",
+   "url": "https://www.beslist.nl/p/klipsch-flexus-core-300-zilver-walnoot/655/0743878067132/",
    "coupon": null,
    "diff_pct": -9.9,
    "avg2026": 998,
    "threshold": 898,
+   "owner": "gedeeld"
+  },
+  {
+   "product": "beam_ultra",
+   "name": "Beam Ultra",
+   "full_name": "Sonos Beam Ultra",
+   "group": "Speakers",
+   "group_id": "soundbar",
+   "status": "Scherp",
+   "best": 622.31,
+   "shop": "bol.",
+   "url": "https://www.kieskeurig.nl/soundbar/product/57043127-sonos-beam-ultra-zwart-7-1-2-kanalen",
+   "coupon": null,
+   "diff_pct": -9.7,
+   "avg2026": 689,
+   "threshold": 620,
    "owner": "gedeeld"
   },
   {
@@ -85,9 +101,9 @@
    "shop": "Joybuy.nl",
    "url": "https://www.kieskeurig.nl/soundbar/product/52197797-bose-lifestyle-ultra-soundbar-zwart",
    "coupon": null,
-   "diff_pct": -6.4,
-   "avg2026": 951,
-   "threshold": 856,
+   "diff_pct": -6.3,
+   "avg2026": 950,
+   "threshold": 855,
    "owner": "gedeeld"
   },
   {
@@ -103,7 +119,7 @@
    "coupon": null,
    "diff_pct": -6.2,
    "avg2026": 726,
-   "threshold": 653,
+   "threshold": 654,
    "owner": "gedeeld"
   },
   {
@@ -133,7 +149,7 @@
    "shop": "art & craft",
    "url": "https://www.kieskeurig.be/soundbar/product/51533010-sonos-arc-ultra-zwart",
    "coupon": null,
-   "diff_pct": -5.4,
+   "diff_pct": -5.3,
    "avg2026": 843,
    "threshold": 759,
    "owner": "gedeeld"
@@ -146,8 +162,8 @@
    "group_id": "sad",
    "status": "Normaal",
    "best": 110.0,
-   "shop": "Amazon",
-   "url": "https://www.kieskeurig.nl/energy_light/product/40637724-beurer-tl-85-daglichtlamp",
+   "shop": "Amazon.nl",
+   "url": "https://www.beslist.nl/p/beurer-tl-85-sfeer-energielicht-led/286/6970229250293/",
    "coupon": null,
    "diff_pct": -4.6,
    "avg2026": 115,
@@ -171,22 +187,6 @@
    "owner": "jasper"
   },
   {
-   "product": "beam_ultra",
-   "name": "Beam Ultra",
-   "full_name": "Sonos Beam Ultra",
-   "group": "Speakers",
-   "group_id": "soundbar",
-   "status": "Normaal",
-   "best": 689.0,
-   "shop": "HelloTV",
-   "url": "https://www.kieskeurig.nl/soundbar/product/57043127-sonos-beam-ultra-zwart-7-1-2-kanalen",
-   "coupon": null,
-   "diff_pct": -0.1,
-   "avg2026": 690,
-   "threshold": 621,
-   "owner": "gedeeld"
-  },
-  {
    "product": "cb_series2",
    "name": "CurrentBody S2",
    "full_name": "CurrentBody Skin LED Light Therapy Mask Series 2",
@@ -197,7 +197,7 @@
    "shop": "CurrentBody NL",
    "url": "https://www.currentbody.nl/products/currentbody-skin-led-light-therapy-mask-series-2",
    "coupon": null,
-   "diff_pct": 0.0,
+   "diff_pct": -0.0,
    "avg2026": 450,
    "threshold": 405,
    "owner": "gedeeld"
@@ -229,7 +229,7 @@
    "shop": "Nordic Nest NL",
    "url": "https://www.kieskeurig.nl/pan/product/3306476-demeyere-apollo-conische-sauteuse-zonder-deksel-24-cm",
    "coupon": null,
-   "diff_pct": 2.2,
+   "diff_pct": 2.1,
    "avg2026": 166,
    "threshold": 150,
    "owner": "jasper"
@@ -245,9 +245,9 @@
    "shop": "bol. Plaza",
    "url": "https://www.kieskeurig.nl/stoel/product/12810036-innolux-supernova-led-daglichtlamp",
    "coupon": null,
-   "diff_pct": 3.5,
-   "avg2026": 521,
-   "threshold": 469,
+   "diff_pct": 3.6,
+   "avg2026": 520,
+   "threshold": 468,
    "owner": "jasper"
   },
   {
