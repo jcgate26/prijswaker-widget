@@ -1,8 +1,8 @@
 {
  "name": "BF Deals",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "dashboard": "https://claude.ai/artifact/UiurK16WKyuJygsnKk8xAM",
- "deals": 1,
+ "deals": 0,
  "groups": [
   {
    "id": "soundbar",
@@ -27,22 +27,6 @@
  ],
  "items": [
   {
-   "product": "shark_cryoglow",
-   "name": "Shark CryoGlow",
-   "full_name": "Shark CryoGlow LED-masker met Under-Eye-Cooling (FW312EU)",
-   "group": "LED face masks",
-   "group_id": "skinmask",
-   "status": "Deal",
-   "best": 194.65,
-   "shop": "Sharkninja.nl",
-   "url": "https://www.beslist.nl/p/shark-fw312eu-cryoglow-lichttherapie-apparaat-groen-1-st/286/0622356368223/",
-   "coupon": "YOURGIFT15",
-   "diff_pct": -23.0,
-   "avg2026": 253,
-   "threshold": 227,
-   "owner": "gedeeld"
-  },
-  {
    "product": "flexus_300",
    "name": "Flexus Core 300",
    "full_name": "Klipsch Flexus Core 300",
@@ -59,6 +43,22 @@
    "owner": "gedeeld"
   },
   {
+   "product": "shark_cryoglow",
+   "name": "Shark CryoGlow",
+   "full_name": "Shark CryoGlow LED-masker met Under-Eye-Cooling (FW312EU)",
+   "group": "LED face masks",
+   "group_id": "skinmask",
+   "status": "Scherp",
+   "best": 229.0,
+   "shop": "SharkNinja NL",
+   "url": "https://www.sharkninja.nl/shark-cryoglow-led-masker-met-under-eye-cooling-ijsblauw/FW312EU.html",
+   "coupon": null,
+   "diff_pct": -9.4,
+   "avg2026": 253,
+   "threshold": 227,
+   "owner": "gedeeld"
+  },
+  {
    "product": "lifestyle_ultra",
    "name": "Lifestyle Ultra",
    "full_name": "Bose Lifestyle Ultra Soundbar",
@@ -69,8 +69,8 @@
    "shop": "Joybuy.nl",
    "url": "https://www.beslist.nl/p/bose-lifestyle-ultra-soundbar-zwart-5-1-2-kanaals/655/0017817858601/",
    "coupon": null,
-   "diff_pct": -9.4,
-   "avg2026": 948,
+   "diff_pct": -9.3,
+   "avg2026": 947,
    "threshold": 853,
    "owner": "gedeeld"
   },
@@ -102,7 +102,7 @@
    "url": "https://www.cookandsizzle.com/nl-nl/products/demeyere-apollo-7-conische-sauteuse-28-cm",
    "coupon": null,
    "diff_pct": -7.8,
-   "avg2026": 187,
+   "avg2026": 186,
    "threshold": 168,
    "owner": "jasper"
   },
@@ -114,12 +114,12 @@
    "group_id": "soundbar",
    "status": "Scherp",
    "best": 799.0,
-   "shop": "Sonos.com",
-   "url": "https://www.sonos.com/nl-nl/shop/arc-ultra",
+   "shop": "expert.nl",
+   "url": "https://www.expert.nl/sonos-arc-ultra-zwart-372644358",
    "coupon": null,
-   "diff_pct": -5.1,
-   "avg2026": 842,
-   "threshold": 758,
+   "diff_pct": -5.0,
+   "avg2026": 841,
+   "threshold": 757,
    "owner": "gedeeld"
   },
   {
@@ -181,7 +181,7 @@
    "shop": "coolblue.nl",
    "url": "https://www.coolblue.nl/product/984489/sonos-beam-ultra-zwart.html",
    "coupon": null,
-   "diff_pct": 1.6,
+   "diff_pct": 1.7,
    "avg2026": 688,
    "threshold": 619,
    "owner": "gedeeld"
@@ -229,9 +229,9 @@
    "shop": "Shopvoorgezondheid.nl",
    "url": "https://www.shopvoorgezondheid.nl/products/innolux-supernova-led-daglichtlamp",
    "coupon": null,
-   "diff_pct": 4.0,
+   "diff_pct": 4.1,
    "avg2026": 518,
-   "threshold": 467,
+   "threshold": 466,
    "owner": "jasper"
   },
   {
@@ -245,7 +245,7 @@
    "shop": "bol.com",
    "url": "https://www.beslist.nl/p/harman-kardon-enchant-1100-soundbar-zwart-draadloze-muziekstreaming/655/1200130004940/",
    "coupon": null,
-   "diff_pct": 15.7,
+   "diff_pct": 15.6,
    "avg2026": 727,
    "threshold": 654,
    "owner": "gedeeld"
@@ -261,7 +261,7 @@
    "shop": "Zwilling NL",
    "url": "https://www.zwilling.com/nl/demeyere-apollo-7-conische-sauspan-24-cm-%2F-325-l-40850-223-0/40850-223-0.html",
    "coupon": null,
-   "diff_pct": 25.4,
+   "diff_pct": 25.3,
    "avg2026": 167,
    "threshold": 150,
    "owner": "jasper"
